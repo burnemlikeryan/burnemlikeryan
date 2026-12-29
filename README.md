@@ -19,9 +19,9 @@ Applicants come in from Facebook, LinkedIn, Reed, eFinancialCareers and GoHire a
 Drafted more than 1,000 WhatsApp and email replies, with a person approving every message.
 *Node.js, Gemini API*
 
-**TradeTime** (prototype, not launched)
-A marketplace where people swap skills using tokens instead of cash.
-*Next.js, TypeScript, Supabase, Stripe*
+**[TradeTime](https://tradetime.app)** (in development, sign-up list open)
+A community where skills are the currency. Teach French, earn a token, then spend it learning guitar from someone else. No money changes hands.
+*Next.js, TypeScript, Supabase, Daily.co*
 
 ## How I work
 

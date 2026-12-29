@@ -4,7 +4,7 @@ I find what slows a team down, then build the fix. I started out as an electrici
 
 **[Try my interactive portfolio](https://burnemlikeryan.github.io/Portfolio/)**
 
-London, UK · burnemlikeryan@gmail.com · [LinkedIn](https://www.linkedin.com/in/ryan-burnham-b47599144/)
+London, UK · ryanburnham.work@gmail.com · [LinkedIn](https://www.linkedin.com/in/ryan-burnham-b47599144/)
 
 ## Things I've built
 

@@ -1,41 +1,30 @@
 # Ryan Burnham
-### AI Automation & Solutions Builder
 
-I turn vague goals into working, AI-powered systems. Solo — using Python, LLM APIs (Claude & Gemini) and automation platforms — I design and ship autonomous tools that do real, end-to-end work at scale. I'm strongest where there's no playbook: mapping the moving parts, wiring them together, and fixing what breaks until it runs.
+I find what slows a team down, then build the fix. I started out as an electrician; now I connect the tools a business runs on.
 
-📍 London, UK · open to remote &nbsp;·&nbsp; 📧 burnemlikeryan@gmail.com &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/ryan-burnham-b47599144/)
+**[Try my interactive portfolio](https://burnemlikeryan.github.io/Portfolio/)**
 
----
+London, UK · burnemlikeryan@gmail.com · [LinkedIn](https://www.linkedin.com/in/ryan-burnham-b47599144/)
 
-## 🛠️ Featured Projects
+## Things I've built
 
-### 🤖 Self-Governing Multi-Agent AI System
-A **~14,000-line** system where AI "citizens" run an autonomous software guild 24/7 — they propose ideas, debate and approve them through a chain-of-command, build the tools, verify them, and improve over time. **Has autonomously generated 800+ working tools.**
-- Multi-LLM orchestration with automatic failover across providers
-- Governance layer: charters, cost estimates, approval gates, safety guardrails
-- Cost-aware resource budgeting so agents self-pace their usage
-- A two-way channel so the agents can message me and I can reply
-- **Stack:** Python · Claude / Gemini / Groq APIs · Streamlit
+**Team reporting system** (in use)
+Calls and client sessions are logged in one place, checked, and sent out as scored daily, weekly and monthly reports. I started it, set the rules, tested it and rolled it out to the team.
+*Google Apps Script, Forms, Sheets, Salesforce, Acuity*
 
-### 📨 Autonomous Job-Hunting System
-A **~13,000-line** Python engine that runs the whole job search hands-free: discovers roles across multiple sources, filters them with AI, tailors a unique CV *and* cover letter per role, and submits via ATS forms.
-- Playwright headless browser automation across Ashby, Greenhouse, Lever, Workable
-- Per-role document tailoring with LLMs, cached to avoid repeat calls
-- IMAP inbox monitoring for replies/bounces, with a live dashboard
-- *Screened thousands of listings; produced 50+ fully-tailored applications*
-- **Stack:** Python · Playwright · Gemini API · IMAP / SMTP
+**25 Zapier automations, from advert to booked interview**
+Applicants come in from Facebook, LinkedIn, Reed, eFinancialCareers and GoHire and are added to Salesforce. They then get an email and WhatsApp with an Acuity booking link, and each stage is logged in their Salesforce notes.
 
-### 🔄 TradeTime.app
-A **~8,500-line** skill-swap marketplace web app where people trade skills and time instead of money.
-- **Stack:** JavaScript / React
+**Follow-up assistant** (used July to September 2026)
+Drafted more than 1,000 WhatsApp and email replies, with a person approving every message.
+*Node.js, Gemini API*
 
----
+**TradeTime** (prototype, not launched)
+A marketplace where people swap skills using tokens instead of cash.
+*Next.js, TypeScript, Supabase, Stripe*
 
-## 🧰 Skills
-**AI & Automation:** LLM orchestration (Claude, Gemini) · prompt design · Zapier · Make.com · n8n
-**Build:** Python (AI-assisted) · REST APIs & webhooks · Playwright · Streamlit · Google Apps Script
+## How I work
 
-## 📫 Contact
-📧 burnemlikeryan@gmail.com &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/ryan-burnham-b47599144/)
+I'm self-taught, and AI tools write most of the code in my larger projects. I work out the problem, decide the rules, direct the build, test it against real cases and get people using it.
 
-> No CS degree — everything here was designed and shipped solo, in live environments.
+**Tools:** Zapier, Google Apps Script, Salesforce, Twilio, Cloudflare Workers, Claude, Gemini API, Python, Node.js
